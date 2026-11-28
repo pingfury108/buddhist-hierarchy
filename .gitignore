@@ -11,3 +11,6 @@
 # 临时文件
 *.tmp
 *.bak
+
+# mdbook 构建产物（由 CI 生成）
+/book/

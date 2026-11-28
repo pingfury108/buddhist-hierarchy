@@ -1,0 +1,36 @@
+[book]
+title = "佛教圣者谱系"
+authors = ["pingfury108"]
+description = "从佛到饿鬼地狱的十层圣者谱系：十四篇正文、十五篇解释、卡片文案与矢量图"
+language = "zh-CN"
+src = "."
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+site-url = "/buddhist-hierarchy/"
+git-repository-url = "https://github.com/pingfury108/buddhist-hierarchy"
+edit-url-template = "https://github.com/pingfury108/buddhist-hierarchy/edit/main/{path}"
+default-theme = "light"
+preferred-dark-theme = "navy"
+no-section-label = false
+additional-css = ["book-theme.css"]
+# 卡片文案是工作稿，不进入在线图书
+exclude = ["卡片文案/"]
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
+
+[output.html.fold]
+enable = false
+level = 1

@@ -1,0 +1,109 @@
+/* 与正文矢量图保持一致的排版取向：暖纸底、宋体正文、暗朱红作强调 */
+
+:root {
+  --accent: #8a2b21;
+}
+
+.light, .rust {
+  --bg: #faf8f3;
+  --fg: #1a1a1a;
+}
+
+.light .sidebar {
+  background: #f3efe6;
+  border-right: 1px solid #e2ddd2;
+}
+
+.content {
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", Georgia, serif;
+  line-height: 1.9;
+  max-width: 780px;
+}
+
+.content p {
+  margin: 0.9em 0;
+}
+
+.content h1,
+.content h2,
+.content h3 {
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.content h1 {
+  margin-top: 1.2em;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid #e2ddd2;
+}
+
+.content h2 {
+  margin-top: 2em;
+  color: var(--accent);
+}
+
+.content h3 {
+  margin-top: 1.6em;
+}
+
+/* 表格：浅色斑马纹，与图内配色一致 */
+.content table {
+  border-collapse: collapse;
+  font-size: 0.94em;
+  margin: 1.2em 0;
+}
+
+.content table th {
+  background: #f3efe6;
+  font-weight: 600;
+}
+
+.content table th,
+.content table td {
+  border: 1px solid #e2ddd2;
+  padding: 0.5em 0.8em;
+}
+
+.content table tr:nth-child(even) td {
+  background: #fbf9f5;
+}
+
+/* 引用块：左侧细线，不用大色块 */
+.content blockquote {
+  border-left: 3px solid var(--accent);
+  background: transparent;
+  padding: 0.2em 1em;
+  color: #4a4a4a;
+  margin: 1.2em 0;
+}
+
+/* 代码块仍用于少量序列表，保持低调 */
+.content pre {
+  background: #f3efe6;
+  border: 1px solid #e2ddd2;
+}
+
+.content code {
+  background: #f3efe6;
+  color: #6b2b22;
+}
+
+/* 图：居中并留白 */
+.content img {
+  display: block;
+  margin: 1.6em auto;
+  max-width: 100%;
+}
+
+/* 侧边栏中文更紧凑 */
+.sidebar .chapter li a {
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", Georgia, serif;
+}
+
+/* 打印：去掉背景色，节省墨水 */
+@media print {
+  .content table th { background: none; }
+  .content table tr:nth-child(even) td { background: none; }
+  .content pre { background: none; }
+}
